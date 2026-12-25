@@ -188,6 +188,7 @@ Understanding the subject and its relationship to the verb requires tracking lon
 # 2. Levels of NLP
 
 Language processing is commonly divided into different linguistic levels. Each level focuses on a different aspect of human language.
+![](./images/linguisticAnalysis.jpg)
 
 ## 2.1 Phonological Analysis
 
@@ -349,6 +350,7 @@ Pragmatic analysis considers\:
 # 3. NLP Pipeline
 
 An NLP pipeline is a sequence of operations used to transform raw text into meaningful information or model predictions.
+![](./images/mlnlp_pipeline.jpg)
 
 A typical pipeline consists of\:
 
@@ -1707,6 +1709,7 @@ It has two main architectures\:
 
 1. Continuous Bag of Words (CBOW).
 2. Skip-gram.
+![](./images/word2vec_architectur.jpg)
 
 ### A. CBOW (Continuous Bag of Words)
 
@@ -2117,6 +2120,7 @@ Relationships\:
 - apple → object of eats.
 - The → determiner of boy.
 - an → determiner of apple.
+![](./images/dependency_parsing.jpg)
 
 Example with spaCy\:
 
@@ -2290,6 +2294,7 @@ $$
 This demonstrates how a sentence is generated using grammar rules.
 
 ## 9.3 Parse Tree
+![](./images/parse_tree.jpg)
 
 A parse tree represents the hierarchical structure of a sentence.
 
@@ -3701,6 +3706,7 @@ The embedding weights are learned during model training unless pretrained and fr
 ---
 
 # 15. Recurrent Neural Networks (RNN)
+![](./images/rnn_art.jpg)
 
 (Important deep learning topic)
 
@@ -3878,6 +3884,9 @@ The model may need to remember an earlier language-related clue across many word
 Each hidden state depends on the previous one, limiting parallel processing across time steps.
 
 ## 15.6 Types of RNN Architectures
+
+![](./images/rnn_types.jpg)
+
 | Architecture | Description | Example |
 |--------|--------|--------|
 | One-to-One | One input, one output | Basic classification |
@@ -4112,6 +4121,7 @@ model.summary()
 ---
 
 # 17. Gated Recurrent Unit (GRU)
+![](./images/lstm_gates.jpg)
 
 GRU is another type of gated RNN.
 
@@ -4210,6 +4220,9 @@ Output:
 ```
 
 ## 18.1 Encoder-Decoder Architecture
+
+![](./images/encode_decoder.jpg)
+
 A traditional Seq2Seq model consists of two major components.
 
 ### Encoder
@@ -4273,6 +4286,9 @@ When interpreting `it`, the model needs to determine which earlier word it refer
 Attention can assign different importance scores to the words in the sentence.
 
 ## 19.1 Basic Attention Architecture
+
+![](./images/basic_attention_art.jpg)
+
 Attention has three main components\:
 
 - Query (Q).
@@ -4409,6 +4425,7 @@ This allows the model to capture contextual relationships between words.
 Instead of calculating attention once, the Transformer calculates multiple attention operations in parallel.
 
 Each operation is called an attention head.
+![](./images/mulit_head_attention.jpg)
 
 Formula\:
 
@@ -4445,6 +4462,7 @@ The Transformer is a neural network architecture introduced in the 2017 research
 It replaced recurrence with attention-based processing as its central sequence modeling mechanism.
 
 Transformers are the foundation of many modern NLP systems.
+![](./images/transformer.webp)
 
 ## 20.1 Why Transformers?
 
@@ -6290,6 +6308,8 @@ Try answering these questions without looking at the notes.
 ---
 
 ## Final understanding: How all NLP concepts connect
+
+![](./images/final_nlp.jpg)
 The entire field can be understood through one progression\:
 
 1. **Language\:** Human beings communicate through words and sentences.
